@@ -11,7 +11,8 @@ Nello specifico, ogni queue genera un client utilizzando come parametri i tokens
 
 **Links:**
 - <a href="https://developer.twitter.com/en/docs.html">Twitter API</a> 
-- <a href="https://www.tumblr.com/docs/en/api/v2">Tumblr API</a> 
+- <a href="https://www.tumblr.com/docs/en/api/v2">Tumblr API</a>
+- <a href="https://www.flickr.com/services/api/">Flickr API</a> 
 
 
 ### oAuth
